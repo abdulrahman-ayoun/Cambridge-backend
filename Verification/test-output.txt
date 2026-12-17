@@ -1,0 +1,52 @@
+ current_database |  current_user  | rolsuper |     owner      
+------------------+----------------+----------+----------------
+ cambridge_db     | cambridge_user | f        | cambridge_user
+(1 row)
+
+         MigrationId          | ProductVersion 
+------------------------------+----------------
+ 20261217195457_InitialCreate | 8.0.11
+(1 row)
+
+ Id | CertificateWeight | HourWeight 
+----+-------------------+------------
+  1 |             10.00 |       1.00
+(1 row)
+
+       Status       | count 
+--------------------+-------
+ Collected          |     1
+ Completed          |     1
+ Preparing          |     1
+ ReadyForCollection |     1
+ Received           |     1
+ Submitted          |     1
+(6 rows)
+
+psql:Verification/verify.sql:64: NOTICE:  All seed and constraint checks passed
+DO
+ROLLBACK
+No changes have been made to the model since the last migration.
+{"message":"API is running."}
+/api/development/database-summary 200
+/api/development/training-centers 200
+/api/health 200
+/api/health/database 200
+{"message":"API is running."}
+Restart matches: {"trainingCenters":6,"trainers":7,"students":10,"courses":7,"certificateRequests":3,"certificates":6,"certificateStatusHistories":15,"pointsConfigurations":1}
+/api/health/database => 200
+waiting for server to shut down.... done
+server stopped
+/api/health/database => 503
+{"message":"PostgreSQL unavailable."}
+/api/health => 200
+waiting for server to start.... done
+server started
+/api/health/database => 200
+/api/health/database => 200
+/api/development/training-centers => 404
+/api/development/database-summary => 404
+/swagger/index.html => 404
+VERIFIED
+waiting for server to shut down.... done
+server stopped

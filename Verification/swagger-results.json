@@ -1,0 +1,62 @@
+{
+  "/api/development/database-summary": {
+    "trainingCenters": 6,
+    "trainers": 7,
+    "students": 10,
+    "courses": 7,
+    "certificateRequests": 3,
+    "certificates": 6,
+    "certificateStatusHistories": 15,
+    "pointsConfigurations": 1
+  },
+  "/api/development/training-centers": [
+    {
+      "id": 1,
+      "name": "Riverside Learning Hub",
+      "trainerCount": 1,
+      "studentCount": 2,
+      "courseCount": 1
+    },
+    {
+      "id": 2,
+      "name": "Northgate Skills Academy",
+      "trainerCount": 1,
+      "studentCount": 2,
+      "courseCount": 1
+    },
+    {
+      "id": 3,
+      "name": "Harbor Point Training Center",
+      "trainerCount": 1,
+      "studentCount": 1,
+      "courseCount": 1
+    },
+    {
+      "id": 4,
+      "name": "Maple Grove Institute",
+      "trainerCount": 1,
+      "studentCount": 2,
+      "courseCount": 1
+    },
+    {
+      "id": 5,
+      "name": "Summit Tech Campus",
+      "trainerCount": 2,
+      "studentCount": 2,
+      "courseCount": 2
+    },
+    {
+      "id": 6,
+      "name": "Eastbridge Learning Studio",
+      "trainerCount": 1,
+      "studentCount": 1,
+      "courseCount": 1
+    }
+  ],
+  "/api/health": {
+    "message": "API is running."
+  },
+  "/api/health/database": {
+    "message": "PostgreSQL connected."
+  }
+}

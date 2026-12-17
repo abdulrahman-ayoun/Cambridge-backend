@@ -1,0 +1,16 @@
+@base = http://localhost:5080
+
+GET {{base}}/api/health
+Accept: application/json
+
+###
+GET {{base}}/api/health/database
+Accept: application/json
+
+###
+GET {{base}}/api/development/database-summary
+Accept: application/json
+
+###
+GET {{base}}/api/development/training-centers
+Accept: application/json
